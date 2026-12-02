@@ -1,20 +1,19 @@
-# odd fit
+# @babel/core
 
-Frontend-only React prototype of the odd fit multi-store fashion marketplace.
+> Babel compiler core.
 
-## Run
-    npm install
-    npm run dev
+See our website [@babel/core](https://babeljs.io/docs/babel-core) for more information or the [issues](https://github.com/babel/babel/issues?utf8=%E2%9C%93&q=is%3Aissue+label%3A%22pkg%3A%20core%22+is%3Aopen) associated with this package.
 
-## Demo accounts
-- Customer: customer@oddfit.com / customer123
-- Seller (Street Store): seller@oddfit.com / seller123
+## Install
 
-## What is simulated
-- AI assistant: `src/ai.js` parses text (type, color, gender, style, store, max price) and scores mock products. Swap the body of `askAI` for a real API later.
-- Voice: browser Web Speech API (Chrome/Edge/Safari). The transcript lands in the input so you can edit it before sending.
-- Auth, carts, favorites, orders and products live in LocalStorage (`cart_<userId>`, `favorites_<userId>`, shared `orders`/`products`). Passwords are SHA-256 hashed for the demo only. This is not production security.
-- Payments (Visa, Apple Pay, Cash on Delivery) are simulated; no card data is collected.
+Using npm:
 
-## Logo
-`public/logo-mark.png` (transparent, navbar/footer/favicon) and `public/logo.png` (hero tile) come from your ODD logo.
+```sh
+npm install --save-dev @babel/core
+```
+
+or using yarn:
+
+```sh
+yarn add @babel/core --dev
+```
