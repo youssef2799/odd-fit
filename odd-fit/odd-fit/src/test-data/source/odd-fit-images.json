@@ -1,0 +1,645 @@
+{
+ "site": "odd fit",
+ "image_format": "SVG (base64 data URI) - use directly in <img src>",
+ "categories": [
+  {
+   "id": "women",
+   "name": "Women",
+   "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTUwIiB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2MDAiPjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMTUwIiByeD0iOCIgZmlsbD0iIzJhMmEyZSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcuNSAyNC4wKSBzY2FsZSgwLjg1IDAuODUpIj48cGF0aCBmaWxsPSIjMWExYTFhIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0zNCAxNCBMNjYgMTQgTDg2IDcwIEw4MCA3NCBMNzAgNTAgTDc0IDExMiBMMjYgMTEyIEwzMCA1MCBMMjAgNzQgTDE0IDcwWiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTUwIDIwIEw1MCAxMTIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTA3LjUgMjQuMCkgc2NhbGUoMC44NSAwLjg1KSI+PHBhdGggZmlsbD0iI0YzRjBFOCIgc3Ryb2tlPSJyZ2JhKDAsMCwwLC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMzggMTQgTDYyIDE0IEw2NiAzNiBMNzggMTA4IEwyMiAxMDggTDM0IDM2WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTQwIDMyIEw2MCAzMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDMuMiAyNC4wKSBzY2FsZSgwLjkzNSAwLjg1KSI+PHBhdGggZmlsbD0iIzZiNGEzMiIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMjggMjQgTDggNDIgTDE0IDgyIEwyNiA3OCBMMjggNTIgTDI4IDEwNCBMNzIgMTA0IEw3MiA1MiBMNzQgNzggTDg2IDgyIEw5MiA0MiBMNzIgMjQgUTUwIDM2IDI4IDI0WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTM2IDI0IFE1MCA4IDY0IDI0Ii8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNDAgODAgTDYwIDgwIEw2MiA5OCBMMzggOThaIi8+PC9nPjwvc3ZnPg==",
+   "image_alt": "Illustration: Women's clothing: abayas, dresses, jeans, shirts, hoodies and knitwear.",
+   "products": [
+    {
+     "id": 6,
+     "name": "Boxy Hoodie",
+     "category": "women",
+     "type": "hoodie",
+     "store": "Street Store",
+     "price_egp": 920,
+     "colors": [
+      "Cream",
+      "Brown"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4xIDEuMCkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zNiAyNCBRNTAgOCA2NCAyNCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTQwIDgwIEw2MCA4MCBMNjIgOTggTDM4IDk4WiIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Boxy Hoodie (hoodie/sweatshirt) in cream, oversized fit."
+    },
+    {
+     "id": 9,
+     "name": "Straight Jeans",
+     "category": "women",
+     "type": "jeans",
+     "store": "Delta Denim",
+     "price_egp": 820,
+     "colors": [
+      "Blue",
+      "Black"
+     ],
+     "image_color": "Blue",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMzYjViOGMiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMyIDE0IEw2OCAxNCBMNzIgMTA4IEw1NCAxMDggTDUwIDQyIEw0NiAxMDggTDI4IDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMiAyNCBMNjggMjQgTTQ2IDI0IEw0NiAzOCIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Straight Jeans (jeans) in blue."
+    },
+    {
+     "id": 11,
+     "name": "Mom Jeans",
+     "category": "women",
+     "type": "jeans",
+     "store": "Delta Denim",
+     "price_egp": 760,
+     "colors": [
+      "Blue",
+      "Stone"
+     ],
+     "image_color": "Blue",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMzYjViOGMiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE0IEw3MCAxNCBMODAgMTA4IEw1NCAxMDggTDUwIDQyIEw0NiAxMDggTDIwIDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMiAyNCBMNjggMjQgTTQ2IDI0IEw0NiAzOCIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Mom Jeans (jeans) in blue, wide leg."
+    },
+    {
+     "id": 16,
+     "name": "Poplin Shirt",
+     "category": "women",
+     "type": "shirt",
+     "store": "Classic Store",
+     "price_egp": 590,
+     "colors": [
+      "Cream",
+      "Blue"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE4IEwxMiAzMiBMMjAgNDggTDI4IDQyIEwyOCAxMDIgTDcyIDEwMiBMNzIgNDIgTDgwIDQ4IEw4OCAzMiBMNzAgMTggUTUwIDMwIDMwIDE4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTM3IDE5IEw1MCAzNCBMNjMgMTkiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik01MCAzNCBMNTAgMTAyIi8+PC9nPjwvc3ZnPg==",
+     "image_alt": "Illustration of the Poplin Shirt (shirt) in cream."
+    },
+    {
+     "id": 17,
+     "name": "Pleated Trousers",
+     "category": "women",
+     "type": "pants",
+     "store": "Classic Store",
+     "price_egp": 730,
+     "colors": [
+      "Black",
+      "Stone"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE0IEw3MCAxNCBMODAgMTA4IEw1NCAxMDggTDUwIDQyIEw0NiAxMDggTDIwIDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMiAyNCBMNjggMjQiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Pleated Trousers (pants) in black, wide leg."
+    },
+    {
+     "id": 29,
+     "name": "Everyday Abaya",
+     "category": "women",
+     "type": "abaya",
+     "store": "Modest House",
+     "price_egp": 1450,
+     "colors": [
+      "Black",
+      "Navy"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTM0IDE0IEw2NiAxNCBMODYgNzAgTDgwIDc0IEw3MCA1MCBMNzQgMTEyIEwyNiAxMTIgTDMwIDUwIEwyMCA3NCBMMTQgNzBaIi8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNTAgMjAgTDUwIDExMiIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Everyday Abaya (abaya) in black."
+    },
+    {
+     "id": 30,
+     "name": "Linen Abaya",
+     "category": "women",
+     "type": "abaya",
+     "store": "Modest House",
+     "price_egp": 1250,
+     "colors": [
+      "Cream",
+      "Olive"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTM0IDE0IEw2NiAxNCBMODYgNzAgTDgwIDc0IEw3MCA1MCBMNzQgMTEyIEwyNiAxMTIgTDMwIDUwIEwyMCA3NCBMMTQgNzBaIi8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDAsMCwwLC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNTAgMjAgTDUwIDExMiIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Linen Abaya (abaya) in cream."
+    },
+    {
+     "id": 31,
+     "name": "Wedding Dress",
+     "category": "women",
+     "type": "dress",
+     "store": "Modest House",
+     "price_egp": 2300,
+     "colors": [
+      "Black",
+      "Navy"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTM4IDE0IEw2MiAxNCBMNjYgMzYgTDc4IDEwOCBMMjIgMTA4IEwzNCAzNloiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik00MCAzMiBMNjAgMzIiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Wedding Dress (dress) in black."
+    },
+    {
+     "id": 32,
+     "name": "Summer Dress",
+     "category": "women",
+     "type": "dress",
+     "store": "Modest House",
+     "price_egp": 830,
+     "colors": [
+      "Cream",
+      "Blue"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTM4IDE0IEw2MiAxNCBMNjYgMzYgTDc4IDEwOCBMMjIgMTA4IEwzNCAzNloiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik00MCAzMiBMNjAgMzIiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Summer Dress (dress) in cream."
+    },
+    {
+     "id": 33,
+     "name": "Knit Cardigan",
+     "category": "women",
+     "type": "jacket",
+     "store": "Modest House",
+     "price_egp": 860,
+     "colors": [
+      "Cream",
+      "Brown"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik00MCAyNCBMNTAgNDIgTDYwIDI0Ii8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDAsMCwwLC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNTAgNDIgTDUwIDEwNCIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Knit Cardigan (jacket) in cream."
+    },
+    {
+     "id": 34,
+     "name": "Basic Tee",
+     "category": "women",
+     "type": "tee",
+     "store": "Urban Thread",
+     "price_egp": 260,
+     "colors": [
+      "Cream",
+      "Black",
+      "Grey"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE4IEwxMiAzMiBMMjAgNDggTDI4IDQyIEwyOCAxMDIgTDcyIDEwMiBMNzIgNDIgTDgwIDQ4IEw4OCAzMiBMNzAgMTggUTUwIDMwIDMwIDE4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTM3IDE5IFE1MCAzMSA2MyAxOSIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Basic Tee (t-shirt) in cream."
+    },
+    {
+     "id": 35,
+     "name": "Oversized Sweatshirt",
+     "category": "women",
+     "type": "hoodie",
+     "store": "Urban Thread",
+     "price_egp": 780,
+     "colors": [
+      "Grey",
+      "Cream"
+     ],
+     "image_color": "Grey",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4xIDEuMCkiPjxwYXRoIGZpbGw9IiM2YjZiNzAiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zNiAyNCBRNTAgOCA2NCAyNCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTQwIDgwIEw2MCA4MCBMNjIgOTggTDM4IDk4WiIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Oversized Sweatshirt (hoodie/sweatshirt) in grey, oversized fit."
+    }
+   ]
+  },
+  {
+   "id": "men",
+   "name": "Men",
+   "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTUwIiB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2MDAiPjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMTUwIiByeD0iOCIgZmlsbD0iIzJhMmEyZSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcuNSAyNC4wKSBzY2FsZSgwLjg1IDAuODUpIj48cGF0aCBmaWxsPSIjMWExYTFhIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0yOCAyNCBMOCA0MiBMMTQgODIgTDI2IDc4IEwyOCA1MiBMMjggMTA0IEw3MiAxMDQgTDcyIDUyIEw3NCA3OCBMODYgODIgTDkyIDQyIEw3MiAyNCBRNTAgMzYgMjggMjRaIi8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMzYgMjQgUTUwIDggNjQgMjQiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik01MCAzNCBMNTAgMTA0Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwNy41IDI0LjApIHNjYWxlKDAuODUgMC44NSkiPjxwYXRoIGZpbGw9IiM1YjVmM2EiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMyIDE0IEw2OCAxNCBMNzIgMTA4IEw1NCAxMDggTDUwIDQyIEw0NiAxMDggTDI4IDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMiAyNCBMNjggMjQiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMCA2MiBMNDAgNjIgTDQwIDc2IEwzMCA3NlogTTYwIDYyIEw3MCA2MiBMNzAgNzYgTDYwIDc2WiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDcuNSAyNC4wKSBzY2FsZSgwLjg1IDAuODUpIj48cGF0aCBmaWxsPSIjM2I1YjhjIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0yOCAyNCBMOCA0MiBMMTQgODIgTDI2IDc4IEwyOCA1MiBMMjggMTA0IEw3MiAxMDQgTDcyIDUyIEw3NCA3OCBMODYgODIgTDkyIDQyIEw3MiAyNCBRNTAgMzYgMjggMjRaIi8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNDAgMjQgTDUwIDQyIEw2MCAyNCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTUwIDQyIEw1MCAxMDQiLz48L2c+PC9zdmc+",
+   "image_alt": "Illustration: Men's clothing: tees, hoodies, jeans, chinos, shirts and jackets.",
+   "products": [
+    {
+     "id": 1,
+     "name": "Oversized Tee",
+     "category": "men",
+     "type": "tee",
+     "store": "Street Store",
+     "price_egp": 450,
+     "colors": [
+      "Black",
+      "Cream",
+      "Stone"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4xIDEuMCkiPjxwYXRoIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE4IEwxMiAzMiBMMjAgNDggTDI4IDQyIEwyOCAxMDIgTDcyIDEwMiBMNzIgNDIgTDgwIDQ4IEw4OCAzMiBMNzAgMTggUTUwIDMwIDMwIDE4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTM3IDE5IFE1MCAzMSA2MyAxOSIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Oversized Tee (t-shirt) in black, oversized fit."
+    },
+    {
+     "id": 2,
+     "name": "Zip Hoodie",
+     "category": "men",
+     "type": "hoodie",
+     "store": "Street Store",
+     "price_egp": 950,
+     "colors": [
+      "Black",
+      "Grey"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zNiAyNCBRNTAgOCA2NCAyNCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTUwIDM0IEw1MCAxMDQiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Zip Hoodie (hoodie/sweatshirt) in black."
+    },
+    {
+     "id": 3,
+     "name": "Oversized Hoodie",
+     "category": "men",
+     "type": "hoodie",
+     "store": "Street Store",
+     "price_egp": 890,
+     "colors": [
+      "Black",
+      "Cream",
+      "Olive"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4xIDEuMCkiPjxwYXRoIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zNiAyNCBRNTAgOCA2NCAyNCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTQwIDgwIEw2MCA4MCBMNjIgOTggTDM4IDk4WiIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Oversized Hoodie (hoodie/sweatshirt) in black, oversized fit."
+    },
+    {
+     "id": 4,
+     "name": "Cargo Pants",
+     "category": "men",
+     "type": "pants",
+     "store": "Street Store",
+     "price_egp": 780,
+     "colors": [
+      "Olive",
+      "Black"
+     ],
+     "image_color": "Olive",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiM1YjVmM2EiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMyIDE0IEw2OCAxNCBMNzIgMTA4IEw1NCAxMDggTDUwIDQyIEw0NiAxMDggTDI4IDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMiAyNCBMNjggMjQiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMCA2MiBMNDAgNjIgTDQwIDc2IEwzMCA3NlogTTYwIDYyIEw3MCA2MiBMNzAgNzYgTDYwIDc2WiIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Cargo Pants (pants) in olive."
+    },
+    {
+     "id": 5,
+     "name": "Graphic Tee",
+     "category": "men",
+     "type": "tee",
+     "store": "Street Store",
+     "price_egp": 390,
+     "colors": [
+      "Cream",
+      "Black"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE4IEwxMiAzMiBMMjAgNDggTDI4IDQyIEwyOCAxMDIgTDcyIDEwMiBMNzIgNDIgTDgwIDQ4IEw4OCAzMiBMNzAgMTggUTUwIDMwIDMwIDE4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTM3IDE5IFE1MCAzMSA2MyAxOSIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Graphic Tee (t-shirt) in cream."
+    },
+    {
+     "id": 7,
+     "name": "Wide-Leg Jeans",
+     "category": "men",
+     "type": "jeans",
+     "store": "Delta Denim",
+     "price_egp": 890,
+     "colors": [
+      "Stone",
+      "Blue"
+     ],
+     "image_color": "Stone",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiM4ZDhhN2QiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE0IEw3MCAxNCBMODAgMTA4IEw1NCAxMDggTDUwIDQyIEw0NiAxMDggTDIwIDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMiAyNCBMNjggMjQgTTQ2IDI0IEw0NiAzOCIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Wide-Leg Jeans (jeans) in stone, wide leg."
+    },
+    {
+     "id": 8,
+     "name": "Denim Jacket",
+     "category": "men",
+     "type": "jacket",
+     "store": "Delta Denim",
+     "price_egp": 1200,
+     "colors": [
+      "Blue",
+      "Black"
+     ],
+     "image_color": "Blue",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMzYjViOGMiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik00MCAyNCBMNTAgNDIgTDYwIDI0Ii8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNTAgNDIgTDUwIDEwNCIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Denim Jacket (jacket) in blue."
+    },
+    {
+     "id": 10,
+     "name": "Denim Shirt",
+     "category": "men",
+     "type": "shirt",
+     "store": "Delta Denim",
+     "price_egp": 640,
+     "colors": [
+      "Blue"
+     ],
+     "image_color": "Blue",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMzYjViOGMiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE4IEwxMiAzMiBMMjAgNDggTDI4IDQyIEwyOCAxMDIgTDcyIDEwMiBMNzIgNDIgTDgwIDQ4IEw4OCAzMiBMNzAgMTggUTUwIDMwIDMwIDE4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTM3IDE5IEw1MCAzNCBMNjMgMTkiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik01MCAzNCBMNTAgMTAyIi8+PC9nPjwvc3ZnPg==",
+     "image_alt": "Illustration of the Denim Shirt (shirt) in blue."
+    },
+    {
+     "id": 12,
+     "name": "Linen Shirt",
+     "category": "men",
+     "type": "shirt",
+     "store": "Classic Store",
+     "price_egp": 720,
+     "colors": [
+      "Cream",
+      "Navy"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE4IEwxMiAzMiBMMjAgNDggTDI4IDQyIEwyOCAxMDIgTDcyIDEwMiBMNzIgNDIgTDgwIDQ4IEw4OCAzMiBMNzAgMTggUTUwIDMwIDMwIDE4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTM3IDE5IEw1MCAzNCBMNjMgMTkiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik01MCAzNCBMNTAgMTAyIi8+PC9nPjwvc3ZnPg==",
+     "image_alt": "Illustration of the Linen Shirt (shirt) in cream."
+    },
+    {
+     "id": 13,
+     "name": "Slim Chinos",
+     "category": "men",
+     "type": "pants",
+     "store": "Classic Store",
+     "price_egp": 680,
+     "colors": [
+      "Stone",
+      "Navy"
+     ],
+     "image_color": "Stone",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiM4ZDhhN2QiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMyIDE0IEw2OCAxNCBMNzIgMTA4IEw1NCAxMDggTDUwIDQyIEw0NiAxMDggTDI4IDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMiAyNCBMNjggMjQiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Slim Chinos (pants) in stone."
+    },
+    {
+     "id": 14,
+     "name": "Knit Polo",
+     "category": "men",
+     "type": "polo",
+     "store": "Classic Store",
+     "price_egp": 640,
+     "colors": [
+      "Navy",
+      "Cream"
+     ],
+     "image_color": "Navy",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMxZDJhNDQiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE4IEwxMiAzMiBMMjAgNDggTDI4IDQyIEwyOCAxMDIgTDcyIDEwMiBMNzIgNDIgTDgwIDQ4IEw4OCAzMiBMNzAgMTggUTUwIDMwIDMwIDE4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTM3IDE5IEw1MCAzNCBMNjMgMTkiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik01MCAzNCBMNTAgNTIiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Knit Polo (polo shirt) in navy."
+    },
+    {
+     "id": 15,
+     "name": "Wedding Blazer",
+     "category": "men",
+     "type": "jacket",
+     "store": "Classic Store",
+     "price_egp": 1900,
+     "colors": [
+      "Black",
+      "Navy"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik00MCAyNCBMNTAgNDIgTDYwIDI0Ii8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNTAgNDIgTDUwIDEwNCIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Wedding Blazer (jacket) in black."
+    },
+    {
+     "id": 36,
+     "name": "Joggers",
+     "category": "men",
+     "type": "pants",
+     "store": "Urban Thread",
+     "price_egp": 540,
+     "colors": [
+      "Grey",
+      "Black"
+     ],
+     "image_color": "Grey",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiM2YjZiNzAiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMyIDE0IEw2OCAxNCBMNzIgMTA4IEw1NCAxMDggTDUwIDQyIEw0NiAxMDggTDI4IDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMiAyNCBMNjggMjQiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Joggers (pants) in grey."
+    },
+    {
+     "id": 37,
+     "name": "Puffer Jacket",
+     "category": "men",
+     "type": "jacket",
+     "store": "Urban Thread",
+     "price_egp": 1700,
+     "colors": [
+      "Black",
+      "Olive"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik00MCAyNCBMNTAgNDIgTDYwIDI0Ii8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNTAgNDIgTDUwIDEwNCIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Puffer Jacket (jacket) in black."
+    }
+   ]
+  },
+  {
+   "id": "kids",
+   "name": "Kids",
+   "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTUwIiB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2MDAiPjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMTUwIiByeD0iOCIgZmlsbD0iIzJhMmEyZSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE2LjAgMzQuMikgc2NhbGUoMC42OCAwLjY4KSI+PHBhdGggZmlsbD0iIzNiNWI4YyIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMzAgMTggTDEyIDMyIEwyMCA0OCBMMjggNDIgTDI4IDEwMiBMNzIgMTAyIEw3MiA0MiBMODAgNDggTDg4IDMyIEw3MCAxOCBRNTAgMzAgMzAgMThaIi8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMzcgMTkgUTUwIDMxIDYzIDE5Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExNi4wIDM0LjIpIHNjYWxlKDAuNjggMC42OCkiPjxwYXRoIGZpbGw9IiM2YjZiNzAiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zNiAyNCBRNTAgOCA2NCAyNCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTUwIDM0IEw1MCAxMDQiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjE2LjAgMzQuMikgc2NhbGUoMC42OCAwLjY4KSI+PHBhdGggZmlsbD0iIzNiNWI4YyIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMzIgMTQgTDY4IDE0IEw3MiAxMDggTDU0IDEwOCBMNTAgNDIgTDQ2IDEwOCBMMjggMTA4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTMyIDI0IEw2OCAyNCBNNDYgMjQgTDQ2IDM4Ii8+PC9nPjwvc3ZnPg==",
+   "image_alt": "Illustration: Children's clothing: tees, hoodies, jeans, polos, joggers and denim jackets.",
+   "products": [
+    {
+     "id": 18,
+     "name": "Kids Graphic Tee",
+     "category": "kids",
+     "type": "tee",
+     "store": "Kids Corner",
+     "price_egp": 280,
+     "colors": [
+      "Cream",
+      "Blue"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE4IEwxMiAzMiBMMjAgNDggTDI4IDQyIEwyOCAxMDIgTDcyIDEwMiBMNzIgNDIgTDgwIDQ4IEw4OCAzMiBMNzAgMTggUTUwIDMwIDMwIDE4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTM3IDE5IFE1MCAzMSA2MyAxOSIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Kids Graphic Tee (t-shirt) in cream."
+    },
+    {
+     "id": 19,
+     "name": "Kids Zip Hoodie",
+     "category": "kids",
+     "type": "hoodie",
+     "store": "Kids Corner",
+     "price_egp": 520,
+     "colors": [
+      "Grey",
+      "Navy"
+     ],
+     "image_color": "Grey",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiM2YjZiNzAiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zNiAyNCBRNTAgOCA2NCAyNCIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTUwIDM0IEw1MCAxMDQiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Kids Zip Hoodie (hoodie/sweatshirt) in grey."
+    },
+    {
+     "id": 20,
+     "name": "Kids Jeans",
+     "category": "kids",
+     "type": "jeans",
+     "store": "Kids Corner",
+     "price_egp": 430,
+     "colors": [
+      "Blue"
+     ],
+     "image_color": "Blue",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMzYjViOGMiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMyIDE0IEw2OCAxNCBMNzIgMTA4IEw1NCAxMDggTDUwIDQyIEw0NiAxMDggTDI4IDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMiAyNCBMNjggMjQgTTQ2IDI0IEw0NiAzOCIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Kids Jeans (jeans) in blue."
+    },
+    {
+     "id": 21,
+     "name": "School Polo",
+     "category": "kids",
+     "type": "polo",
+     "store": "Kids Corner",
+     "price_egp": 240,
+     "colors": [
+      "Cream",
+      "Navy"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMwIDE4IEwxMiAzMiBMMjAgNDggTDI4IDQyIEwyOCAxMDIgTDcyIDEwMiBMNzIgNDIgTDgwIDQ4IEw4OCAzMiBMNzAgMTggUTUwIDMwIDMwIDE4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTM3IDE5IEw1MCAzNCBMNjMgMTkiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik01MCAzNCBMNTAgNTIiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the School Polo (polo shirt) in cream."
+    },
+    {
+     "id": 22,
+     "name": "Kids Joggers",
+     "category": "kids",
+     "type": "pants",
+     "store": "Kids Corner",
+     "price_egp": 350,
+     "colors": [
+      "Grey",
+      "Black"
+     ],
+     "image_color": "Grey",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiM2YjZiNzAiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTMyIDE0IEw2OCAxNCBMNzIgMTA4IEw1NCAxMDggTDUwIDQyIEw0NiAxMDggTDI4IDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zMiAyNCBMNjggMjQiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Kids Joggers (pants) in grey."
+    },
+    {
+     "id": 23,
+     "name": "Kids Denim Jacket",
+     "category": "kids",
+     "type": "jacket",
+     "store": "Kids Corner",
+     "price_egp": 600,
+     "colors": [
+      "Blue"
+     ],
+     "image_color": "Blue",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTAuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMzYjViOGMiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI4IDI0IEw4IDQyIEwxNCA4MiBMMjYgNzggTDI4IDUyIEwyOCAxMDQgTDcyIDEwNCBMNzIgNTIgTDc0IDc4IEw4NiA4MiBMOTIgNDIgTDcyIDI0IFE1MCAzNiAyOCAyNFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik00MCAyNCBMNTAgNDIgTDYwIDI0Ii8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNNTAgNDIgTDUwIDEwNCIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Kids Denim Jacket (jacket) in blue."
+    }
+   ]
+  },
+  {
+   "id": "accessories",
+   "name": "Accessories",
+   "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTUwIiB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2MDAiPjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMTUwIiByeD0iOCIgZmlsbD0iIzJhMmEyZSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExLjggMjYuODA1KSBzY2FsZSgwLjc2NSAwLjc2NSkiPjxwYXRoIGZpbGw9IiNGM0YwRTgiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTI2IDQwIEw3NCA0MCBMODAgMTA4IEwyMCAxMDhaIi8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDAsMCwwLC4zNSkiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBkPSJNMzggNDAgUTM4IDE4IDUwIDE4IFE2MiAxOCA2MiA0MCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTEuOCAyOC4zMzUpIHNjYWxlKDAuNzY1IDAuNzY1KSI+PHBhdGggZmlsbD0iIzZiNGEzMiIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNOCA1NiBMOTIgNTYgTDkyIDY2IEw4IDY2WiIvPjxyZWN0IGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgeD0iNDQiIHk9IjUyIiB3aWR0aD0iMTIiIGhlaWdodD0iMTgiIHJ4PSIyIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIxMS44IDMxLjM5NTAwMDAwMDAwMDAwMykgc2NhbGUoMC43NjUgMC43NjUpIj48cGF0aCBmaWxsPSIjMWQyYTQ0IiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0yMCA3MCBRMjAgMzYgNTIgMzYgUTgwIDM2IDgwIDcwWiBNNTggNzAgUTkyIDcwIDk0IDc4IEw1NCA3OFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik01MiAzNiBMNTIgNzAiLz48L2c+PC9zdmc+",
+   "image_alt": "Illustration: Accessories: canvas tote bags, leather belts and baseball caps.",
+   "products": [
+    {
+     "id": 38,
+     "name": "Canvas Tote",
+     "category": "accessories",
+     "type": "bag",
+     "store": "Carry Co.",
+     "price_egp": 320,
+     "colors": [
+      "Cream",
+      "Black"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgNy4wKSBzY2FsZSgxLjAgMS4wKSI+PHBhdGggZmlsbD0iI0YzRjBFOCIgc3Ryb2tlPSJyZ2JhKDAsMCwwLC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMjYgNDAgTDc0IDQwIEw4MCAxMDggTDIwIDEwOFoiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0zOCA0MCBRMzggMTggNTAgMTggUTYyIDE4IDYyIDQwIi8+PC9nPjwvc3ZnPg==",
+     "image_alt": "Illustration of the Canvas Tote (tote bag) in cream."
+    },
+    {
+     "id": 39,
+     "name": "Leather Belt",
+     "category": "accessories",
+     "type": "belt",
+     "store": "Carry Co.",
+     "price_egp": 290,
+     "colors": [
+      "Black",
+      "Brown"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgOS4wKSBzY2FsZSgxLjAgMS4wKSI+PHBhdGggZmlsbD0iIzFhMWExYSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNOCA1NiBMOTIgNTYgTDkyIDY2IEw4IDY2WiIvPjxyZWN0IGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgeD0iNDQiIHk9IjUyIiB3aWR0aD0iMTIiIGhlaWdodD0iMTgiIHJ4PSIyIi8+PC9nPjwvc3ZnPg==",
+     "image_alt": "Illustration of the Leather Belt (belt) in black."
+    },
+    {
+     "id": 40,
+     "name": "Baseball Cap",
+     "category": "accessories",
+     "type": "cap",
+     "store": "Carry Co.",
+     "price_egp": 220,
+     "colors": [
+      "Black",
+      "Navy"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgMTMuMCkgc2NhbGUoMS4wIDEuMCkiPjxwYXRoIGZpbGw9IiMxYTFhMWEiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgZD0iTTIwIDcwIFEyMCAzNiA1MiAzNiBRODAgMzYgODAgNzBaIE01OCA3MCBROTIgNzAgOTQgNzggTDU0IDc4WiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTUyIDM2IEw1MiA3MCIvPjwvZz48L3N2Zz4=",
+     "image_alt": "Illustration of the Baseball Cap (cap) in black."
+    }
+   ]
+  },
+  {
+   "id": "shoes",
+   "name": "Shoes",
+   "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMDAgMTUwIiB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI2MDAiPjxyZWN0IHdpZHRoPSIzMDAiIGhlaWdodD0iMTUwIiByeD0iOCIgZmlsbD0iIzJhMmEyZSIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDcuNSAxOC45KSBzY2FsZSgwLjg1IDAuODUpIj48cGF0aCBmaWxsPSIjRjNGMEU4IiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xMCA3MCBRMTAgNTAgMzAgNTIgTDQ0IDYyIFE2MCA1OCA4MCA2NiBROTQgNzAgOTIgODIgTDEwIDgyWiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgwLDAsMCwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTEwIDc2IEw5MiA3NiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDcuNSAxOC45KSBzY2FsZSgwLjg1IDAuODUpIj48cGF0aCBmaWxsPSIjMWExYTFhIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xMCA3MCBRMTAgNTAgMzAgNTIgTDQ0IDYyIFE2MCA1OCA4MCA2NiBROTQgNzAgOTIgODIgTDEwIDgyWiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTEwIDc2IEw5MiA3NiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDcuNSAxOC45KSBzY2FsZSgwLjg1IDAuODUpIj48cGF0aCBmaWxsPSIjNmI0YTMyIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxLjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xMCA3MCBRMTAgNTAgMzAgNTIgTDQ0IDYyIFE2MCA1OCA4MCA2NiBROTQgNzAgOTIgODIgTDEwIDgyWiIvPjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZT0icmdiYSgyNTUsMjU1LDI1NSwuMzUpIiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTEwIDc2IEw5MiA3NiIvPjwvZz48L3N2Zz4=",
+   "image_alt": "Illustration: Shoes: sneakers, sandals and loafers.",
+   "products": [
+    {
+     "id": 24,
+     "name": "Court Sneakers",
+     "category": "shoes",
+     "type": "shoes",
+     "store": "Sole Society",
+     "price_egp": 1100,
+     "colors": [
+      "Cream",
+      "Black"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgNC4wKSBzY2FsZSgxLjAgMS4wKSI+PHBhdGggZmlsbD0iI0YzRjBFOCIgc3Ryb2tlPSJyZ2JhKDAsMCwwLC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMTAgNzAgUTEwIDUwIDMwIDUyIEw0NCA2MiBRNjAgNTggODAgNjYgUTk0IDcwIDkyIDgyIEwxMCA4MloiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMCA3NiBMOTIgNzYiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Court Sneakers (shoes) in cream."
+    },
+    {
+     "id": 25,
+     "name": "Runner Sneakers",
+     "category": "shoes",
+     "type": "shoes",
+     "store": "Sole Society",
+     "price_egp": 1350,
+     "colors": [
+      "Grey",
+      "Black"
+     ],
+     "image_color": "Grey",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgNC4wKSBzY2FsZSgxLjAgMS4wKSI+PHBhdGggZmlsbD0iIzZiNmI3MCIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMTAgNzAgUTEwIDUwIDMwIDUyIEw0NCA2MiBRNjAgNTggODAgNjYgUTk0IDcwIDkyIDgyIEwxMCA4MloiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMCA3NiBMOTIgNzYiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Runner Sneakers (shoes) in grey."
+    },
+    {
+     "id": 26,
+     "name": "Leather Sandals",
+     "category": "shoes",
+     "type": "shoes",
+     "store": "Sole Society",
+     "price_egp": 480,
+     "colors": [
+      "Brown",
+      "Black"
+     ],
+     "image_color": "Brown",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgNC4wKSBzY2FsZSgxLjAgMS4wKSI+PHBhdGggZmlsbD0iIzZiNGEzMiIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMTAgNzAgUTEwIDUwIDMwIDUyIEw0NCA2MiBRNjAgNTggODAgNjYgUTk0IDcwIDkyIDgyIEwxMCA4MloiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMCA3NiBMOTIgNzYiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Leather Sandals (shoes) in brown."
+    },
+    {
+     "id": 27,
+     "name": "Slip-On Loafers",
+     "category": "shoes",
+     "type": "shoes",
+     "store": "Sole Society",
+     "price_egp": 950,
+     "colors": [
+      "Black",
+      "Brown"
+     ],
+     "image_color": "Black",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgNC4wKSBzY2FsZSgxLjAgMS4wKSI+PHBhdGggZmlsbD0iIzFhMWExYSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMTAgNzAgUTEwIDUwIDMwIDUyIEw0NCA2MiBRNjAgNTggODAgNjYgUTk0IDcwIDkyIDgyIEwxMCA4MloiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMjU1LDI1NSwyNTUsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMCA3NiBMOTIgNzYiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Slip-On Loafers (shoes) in black."
+    },
+    {
+     "id": 28,
+     "name": "Chunky Sneakers",
+     "category": "shoes",
+     "type": "shoes",
+     "store": "Sole Society",
+     "price_egp": 1250,
+     "colors": [
+      "Cream"
+     ],
+     "image_color": "Cream",
+     "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTQwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU2MCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSI4IiBmaWxsPSIjMmEyYTJlIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAgNC4wKSBzY2FsZSgxLjEgMS4wKSI+PHBhdGggZmlsbD0iI0YzRjBFOCIgc3Ryb2tlPSJyZ2JhKDAsMCwwLC4zNSkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNMTAgNzAgUTEwIDUwIDMwIDUyIEw0NCA2MiBRNjAgNTggODAgNjYgUTk0IDcwIDkyIDgyIEwxMCA4MloiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9InJnYmEoMCwwLDAsLjM1KSIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik0xMCA3NiBMOTIgNzYiLz48L2c+PC9zdmc+",
+     "image_alt": "Illustration of the Chunky Sneakers (shoes) in cream, oversized fit."
+    }
+   ]
+  }
+ ]
+}
